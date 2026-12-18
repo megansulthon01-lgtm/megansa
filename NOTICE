@@ -1,0 +1,6 @@
+Intrusion Detection Reimplementation
+Based on Understanding Intrusion detection by Anirudh Thatipelli (Kaggle, 2021),
+derived from Intrusion Detection by Nidhi Rastogi.
+Original notebook published under Apache License 2.0.
+Modified implementation: modern sklearn API, train-only encoding, reproducible
+seed, explicit R², classification metrics, output files, synthetic smoke test.
