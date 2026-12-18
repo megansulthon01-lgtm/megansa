@@ -1,0 +1,23 @@
+Baseline     | Linear Regression  | R2=-0.1247 | fit=0.002s
+Baseline     | AdaBoost           | Accuracy=0.1867 | fit=0.010s
+Baseline     | RandomForest       | Accuracy=0.1400 | fit=0.022s
+Baseline     | ExtraTrees         | Accuracy=0.1933 | fit=0.013s
+Baseline     | GradientBoost      | Accuracy=0.1867 | fit=0.023s
+Low SD removed | AdaBoost           | Accuracy=0.1733 | fit=0.010s
+Low SD removed | RandomForest       | Accuracy=0.1733 | fit=0.019s
+Low SD removed | ExtraTrees         | Accuracy=0.1933 | fit=0.011s
+Low SD removed | GradientBoost      | Accuracy=0.2067 | fit=0.019s
+Final        | AdaBoost           | Accuracy=0.1667 | fit=0.008s
+Final        | RandomForest       | Accuracy=0.2467 | fit=0.020s
+Final        | ExtraTrees         | Accuracy=0.1867 | fit=0.010s
+Final        | GradientBoost      | Accuracy=0.2333 | fit=0.020s
+Final        | Linear Regression  | R2=-0.1036 | fit=0.001s
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (5) reached and the optimization hasn't converged yet.
+  warnings.warn(
+Final        | MLP                | Accuracy=0.1733 | fit=0.006s
+Done: /tmp/tmpzfw93olo
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.779s
+
+OK

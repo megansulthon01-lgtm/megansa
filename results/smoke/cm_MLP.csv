@@ -1,0 +1,6 @@
+,dos,normal,probe,r2l,u2r
+dos,1,3,0,3,23
+normal,2,2,0,4,22
+probe,1,4,0,1,24
+r2l,2,5,0,0,23
+u2r,3,2,0,2,23

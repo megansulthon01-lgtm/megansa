@@ -1,0 +1,86 @@
+{
+  "mode": "original CSV run",
+  "quick_mlp": true,
+  "quick_ensemble": true,
+  "train_rows": 125973,
+  "test_rows": 10000,
+  "input_features": 41,
+  "labels": [
+    "dos",
+    "normal",
+    "probe",
+    "r2l",
+    "u2r"
+  ],
+  "train_distribution": {
+    "normal": 67343,
+    "dos": 45927,
+    "probe": 11656,
+    "r2l": 995,
+    "u2r": 52
+  },
+  "test_distribution": {
+    "normal": 4329,
+    "dos": 3332,
+    "r2l": 1199,
+    "probe": 1053,
+    "u2r": 87
+  },
+  "constant_removed": [
+    "num_outbound_cmds"
+  ],
+  "low_sd_removed": [
+    "urgent",
+    "num_shells",
+    "root_shell",
+    "num_failed_logins",
+    "num_access_files",
+    "dst_host_srv_diff_host_rate",
+    "diff_srv_rate",
+    "dst_host_diff_srv_rate",
+    "wrong_fragment"
+  ],
+  "ensemble_selected": [
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "count",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_count",
+    "diff_srv_rate",
+    "num_compromised",
+    "dst_bytes",
+    "protocol_type",
+    "srv_count",
+    "logged_in",
+    "dst_host_srv_serror_rate",
+    "dst_host_serror_rate",
+    "same_srv_rate",
+    "serror_rate",
+    "dst_host_count",
+    "srv_serror_rate",
+    "dst_host_rerror_rate"
+  ],
+  "final_features": [
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "count",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_count",
+    "diff_srv_rate",
+    "num_compromised",
+    "dst_bytes",
+    "protocol_type",
+    "srv_count",
+    "logged_in",
+    "dst_host_srv_serror_rate",
+    "same_srv_rate",
+    "dst_host_count",
+    "srv_serror_rate",
+    "dst_host_rerror_rate"
+  ],
+  "seed": 42
+}
